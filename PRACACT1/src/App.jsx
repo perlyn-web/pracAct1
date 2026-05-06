@@ -33,6 +33,7 @@ function App() {
 
       <div className="ticks"></div>
 
+    // This section is just for demonstration purposes. You can remove it.
       <section id="next-steps">
         <div id="docs">
           <svg className="icon" role="presentation" aria-hidden="true">
